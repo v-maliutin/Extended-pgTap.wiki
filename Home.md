@@ -1,4 +1,4 @@
-Welcome to the Extended-pgTap wiki!
+Welcome to the pgSQLTest wiki!
 
 pgTap described [here](https://testanything.org)
 
